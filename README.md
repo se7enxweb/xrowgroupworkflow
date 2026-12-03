@@ -18,3 +18,5 @@ CREATE TABLE xrowgroupworkflow (
   data longtext NOT NULL,
   PRIMARY KEY  (id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8;
+
+**Official status:** Officially Approved for Exponential 6.
